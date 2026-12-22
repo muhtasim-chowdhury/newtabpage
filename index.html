@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Tab</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #000000;
+    }
+    div {
+      display: flex;
+      flex-direction: row;
+      gap: 20px;
+    }
+    a {
+      font-size: 28px;
+      text-decoration: none;
+      color: white;
+      background: rgb(44, 37, 37);
+      border-radius: 100px;
+      width: 150px;
+      height: 150px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.1s ease;
+    }
+    a:hover {
+        background: rgb(60, 50, 50);
+        transition: transform 0.2s ease;
+        transform: scale(1.1);
+    }
+    a:active {
+        transition: transform 0.1s ease;
+        transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+    <div>
+        <a target="_blank" href="https://www.linkedin.com">就職</a>
+        <a target="_blank" href="https://www.google.com/maps">地図</a>
+        <a target="_blank" href="https://www.reddit.com">掲示板</a>
+        <a target="_blank" href="https://calendar.google.com/">カレンダー</a>
+        <a target="_blank" href="https://chatgpt.com/">chatgpt</a>
+        <a target="_blank" href="https://aws.amazon.com/console">AWS</a>
+        <a target="_blank" href="https://github.com">GitHub</a>
+    </div>
+</body>
+</html>
